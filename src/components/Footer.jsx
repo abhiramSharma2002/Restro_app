@@ -38,7 +38,13 @@ const Footer = () => {
             <ul className="social-list">
               {['facebook', 'twitter', 'instagram', 'pinterest'].map((network) => (
                 <li key={network}>
-                  <a href="#" className="social-link" aria-label={network}>
+                 <a
+  href="https://example.com"
+  target="_blank"
+  rel="noreferrer"
+  className="social-link"
+  aria-label={network}
+>
                     {network === 'facebook' && (
                       <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 512 512" fill="currentColor">
                         <path d="M480 257.35c0-123.7-100.3-224-224-224s-224 100.3-224 224c0 111.8 81.9 204.47 189 221.29V322.12h-56.89v-64.77H221V208c0-56.13 33.45-87.16 84.61-87.16 24.51 0 50.15 4.38 50.15 4.38v55.13H327.5c-27.81 0-36.51 17.26-36.51 35v42h62.12l-9.92 64.77H291V478.66c107.1-16.81 189-109.48 189-221.31z"/>
@@ -148,7 +154,7 @@ const Footer = () => {
       <div className="footer-bottom">
         <div className="container">
           <p className="copyright">
-            © 2024 <a href="#">Restro</a> All Rights Reserved.
+            © 2024 <a href="#!">Restro</a> All Rights Reserved.
           </p>
         </div>
       </div>
