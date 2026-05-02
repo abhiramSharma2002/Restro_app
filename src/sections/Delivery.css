@@ -1,0 +1,70 @@
+/* ============================================
+   DELIVERY
+   ============================================ */
+
+.delivery-inner {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: 40px;
+}
+
+.delivery-content { text-align: center; }
+
+.delivery-title {
+  margin-block-end: 20px;
+}
+
+.delivery-title .span { color: var(--deep-saffron); }
+
+.delivery-text {
+  color: var(--sonic-silver);
+  font-size: var(--fs-4);
+  line-height: 1.8;
+  margin-block-end: 28px;
+  max-width: 520px;
+  margin-inline: auto;
+}
+
+/* BANNER */
+.delivery-banner {
+  position: relative;
+  max-width: 500px;
+  width: 100%;
+}
+
+.delivery-img {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  transition: transform 1.2s cubic-bezier(0.25, 0.8, 0.25, 1);
+  transform: translateX(-40px);
+  opacity: 0;
+}
+
+.delivery-img.animate {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+/* RESPONSIVE */
+@media (min-width: 768px) {
+  .delivery-inner {
+    flex-direction: row;
+    gap: 50px;
+  }
+
+  .delivery-content {
+    flex: 1;
+    text-align: left;
+  }
+
+  .delivery-text { margin-inline: 0; }
+
+  .delivery-banner {
+    flex-shrink: 0;
+    width: 48%;
+    max-width: 480px;
+  }
+}

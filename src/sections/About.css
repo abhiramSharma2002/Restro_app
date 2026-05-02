@@ -1,0 +1,103 @@
+/* ============================================
+   ABOUT
+   ============================================ */
+
+.about-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+}
+
+/* BANNER */
+.about-banner {
+  position: relative;
+  max-width: 460px;
+  width: 100%;
+}
+
+.about-img {
+  border-radius: 16px;
+  display: block;
+}
+
+.about-banner .abs-img {
+  bottom: -15px;
+  right: -15px;
+  width: 120px;
+}
+
+/* CONTENT */
+.about-content { text-align: center; }
+
+.about-subtitle,
+.about-title {
+  text-align: center;
+}
+
+.about-text {
+  color: var(--sonic-silver);
+  font-size: var(--fs-4);
+  line-height: 1.8;
+  margin-block-end: 25px;
+}
+
+/* LIST */
+.about-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-block-end: 32px;
+  text-align: left;
+  max-width: 360px;
+  margin-inline: auto;
+}
+
+.about-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--rich-black-fogra-29);
+  font-family: var(--ff-rubik);
+  font-weight: var(--fw-500);
+  font-size: var(--fs-4);
+}
+
+.check-icon {
+  width: 28px;
+  height: 28px;
+  background-color: var(--deep-saffron);
+  color: var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (min-width: 768px) {
+  .about-inner {
+    flex-direction: row;
+    align-items: center;
+    gap: 60px;
+  }
+
+  .about-banner {
+    flex-shrink: 0;
+    width: 42%;
+  }
+
+  .about-content { text-align: left; }
+
+  .about-subtitle,
+  .about-title {
+    text-align: left;
+  }
+
+  .about-list { margin-inline: 0; }
+}

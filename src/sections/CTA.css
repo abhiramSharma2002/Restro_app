@@ -1,0 +1,75 @@
+/* ============================================
+   CTA
+   ============================================ */
+
+.cta {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: hsla(210, 26%, 7%, 0.85);
+}
+
+.cta-inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: 40px;
+}
+
+.cta-content { text-align: center; }
+
+.cta-title {
+  color: var(--white);
+  margin-block-end: 20px;
+}
+
+.cta-title .span { color: var(--deep-saffron); }
+
+.cta-text {
+  color: var(--champagne-pink);
+  font-size: var(--fs-4);
+  line-height: 1.8;
+  margin-block-end: 28px;
+  max-width: 520px;
+  margin-inline: auto;
+}
+
+.cta-banner {
+  position: relative;
+  max-width: 420px;
+  width: 100%;
+}
+
+.cta-img {
+  animation: floatBurger 4s ease-in-out infinite;
+}
+
+@media (min-width: 768px) {
+  .cta-inner {
+    flex-direction: row;
+    align-items: center;
+    gap: 50px;
+  }
+
+  .cta-content {
+    text-align: left;
+    flex: 1;
+  }
+
+  .cta-text { margin-inline: 0; }
+
+  .cta-banner {
+    flex-shrink: 0;
+    width: 42%;
+    max-width: 400px;
+  }
+}

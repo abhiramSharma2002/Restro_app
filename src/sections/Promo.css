@@ -1,0 +1,67 @@
+/* ============================================
+   PROMO
+   ============================================ */
+
+.promo-list {
+  padding-block-end: 20px;
+}
+
+.promo-item {
+  min-width: 260px;
+  scroll-snap-align: start;
+}
+
+.promo-card {
+  background-color: var(--white);
+  padding: 28px 24px 0;
+  border-radius: 16px;
+  box-shadow: var(--shadow-1);
+  text-align: center;
+  overflow: hidden;
+  transition: transform var(--transition-1), box-shadow var(--transition-1);
+}
+
+.promo-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px hsla(0, 0%, 0%, 0.12);
+}
+
+.card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  background-color: hsla(32, 100%, 59%, 0.12);
+  border-radius: 50%;
+  margin-inline: auto;
+  margin-block-end: 16px;
+}
+
+.promo-card .card-title {
+  font-size: 1.9rem;
+  margin-block-end: 10px;
+  color: var(--rich-black-fogra-29);
+}
+
+.promo-card .card-text {
+  color: var(--sonic-silver);
+  font-size: var(--fs-4);
+  line-height: 1.6;
+  margin-block-end: 20px;
+}
+
+.promo-card .card-banner {
+  margin-inline: auto;
+  max-width: 220px;
+  display: block;
+  transition: transform var(--transition-2);
+}
+
+.promo-card:hover .card-banner {
+  transform: scale(1.05);
+}
+
+@media (min-width: 768px) {
+  .promo-item { min-width: 280px; }
+}
